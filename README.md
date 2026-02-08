@@ -165,8 +165,6 @@ El sistema se basa en el siguiente modelo de datos:
 
 La base de datos de Alke Wallet se compone de las siguientes tablas:
 
--
-
 ### _Tabla: USERS_
 
 | Campo        | Tipo         | Descripción                        |
