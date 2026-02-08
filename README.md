@@ -148,7 +148,7 @@ El sistema se basa en el siguiente modelo de datos:
 
 ![Modelo Entidad-Relación](./assets/mer/mer_plan_alke-wallet.png)
 
-### Diagrama MER resultanto luego de crear el modelo en PostgreSQL
+### Diagrama MER resultante luego de crear el modelo físico en PostgreSQL
 
 ![Modelo Entidad-Relación](./assets/mer/mer_alke-wallet.png)
 
